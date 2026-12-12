@@ -1,5 +1,5 @@
 {
- "pulled_at": "2026-12-11T05:05+00:00",
+ "pulled_at": "2026-12-12T04:56+00:00",
  "ig": "17841478475121767",
  "posts": [
   {
@@ -422,6 +422,6 @@
   }
  ],
  "reach_split_30d": {
-  "error": "Graph API error: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AB-SksajaQPNPpK6EsAycm3'}"
+  "error": "Graph API error: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AMADn8RoCjJavr_uvR9k7tu'}"
  }
 }
