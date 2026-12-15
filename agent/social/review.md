@@ -1,4 +1,4 @@
-# Social review — 2026-12-14
+# Social review — 2026-12-15
 
 **Followers:** 56 (+0 since yesterday)
 **Follower growth:** +0 this week vs +0 the week before.
