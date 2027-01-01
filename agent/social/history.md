@@ -1,4 +1,4 @@
-# Post history — pulled 2026-12-31T19:21+00:00
+# Post history — pulled 2027-01-01T19:19+00:00
 
 **Followers vs non-followers (last 30 days):** not readable yet. The token needs `instagram_manage_insights`, which comes with assigning the Instagram account to the system user (Business Settings → System users → Instagram row → Manage → Everything).
 
